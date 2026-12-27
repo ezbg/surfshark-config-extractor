@@ -1,0 +1,6 @@
+configs/
+*.ovpn
+*.zip
+*.key
+*.crt
+__pycache__/
